@@ -1,0 +1,89 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f8;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 700px;
+  margin: auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+header h1 {
+  margin-bottom: 0.2rem;
+}
+
+form {
+  margin: 1.5rem 0;
+}
+
+input {
+  padding: 0.6rem;
+  width: 60%;
+  font-size: 1rem;
+}
+
+button {
+  padding: 0.6rem 1rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #007bff;
+  color: white;
+}
+
+#results {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  margin-bottom: 1rem;
+}
+
+.hidden {
+  display: none;
+}
+
+#error-message {
+  color: red;
+  margin: 1rem 0;
+}
+
+#definitions p {
+  text-align: left;
+}
+
+#synonyms span {
+  display: inline-block;
+  background-color: #e0e7ff;
+  margin: 0.3rem;
+  padding: 0.3rem 0.6rem;
+  border-radius: 5px;
+  transition: transform 0.2s;
+  cursor: pointer;
+}
+
+#synonyms span:hover {
+  transform: scale(1.05);
+}
+
+#saved-words li {
+  cursor: pointer;
+  list-style: none;
+  background: #fff8dc;
+  margin: 0.3rem;
+  padding: 0.3rem 0.6rem;
+  border-radius: 5px;
+  display: inline-block;
+  transition: transform 0.2s;
+}
+
+#saved-words li:hover {
+  transform: scale(1.05);
+}
